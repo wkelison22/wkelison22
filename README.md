@@ -1,5 +1,5 @@
 ## wkelison
-oii, meu nome e wkelison, tenho uma historia um pouco longa com programaçao. Vou cursar cienca da computaçao na UFRPE, tenho qualificaçao para exercer SEO meu professor foi Rick Bains. tenho certificaçao em tecnologia e cibersegurança pelo Graystone college.
+oii, meu nome e wkelison, tenho uma historia um pouco longa com programaçao. Estou cursando cienca da computaçao na UFRPE, tenho qualificaçao para exercer SEO meu professor foi Rick Bains. tenho certificaçao em tecnologia e cibersegurança pelo Graystone college.
 atualmente estou fazendo o FAP(formacao acelerada de programadores), ate o final do curso quero dominar:
 - uso das ferramentas de teste de software
 - java script
