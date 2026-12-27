@@ -1,7 +1,4 @@
-<!-- Garfield top banner -->
-<p align="center">
-  <img src="./assets/garfield-banner.png" alt="Garfield coding with coffee and lasagna" width="100%" />
-</p>
+
 
 <!-- Animated title -->
 <p align="center">
@@ -58,7 +55,7 @@ Languages and areas I've been working with and continuing to improve:
 
 ### FAP Goals & Current Focus
 
-<img align="right" src="./assets/garfield-qa.png" alt="Garfield reviewing code and QA checks" width="320" />
+
 
 By the end of the **Accelerated Programmer Training (FAP)**, my goal is to master:
 
@@ -72,18 +69,16 @@ Right now, I'm focused on specializing in **back-end development** to build a st
 <br clear="right"/>
 
 ---
-
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true&title_color=FF8C00&icon_color=FF8C00" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true&title_color=FF8C00" alt="Most Used Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=wkelison22&show_icons=true&theme=github_dark&hide_border=true&title_color=FF8C00&icon_color=FF8C00" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=wkelison22&layout=compact&theme=github_dark&hide_border=true&title_color=FF8C00" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=github-dark-blue&hide_border=true&ring=FF8C00&fire=FF8C00&currStreakLabel=FF8C00" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=wkelison22&theme=github-dark-blue&hide_border=true&ring=FF8C00&fire=FF8C00&currStreakLabel=FF8C00" alt="GitHub Streak" />
 </p>
-
 ---
 
 ### Let's Connect!
